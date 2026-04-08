@@ -1,0 +1,193 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Full page */
+body {
+  background: linear-gradient(135deg, #667eea, #6ca24b);
+  min-height: 100vh;
+}
+/* Card container */
+.container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 10px 25px hsla(218, 70%, 34%, 0.562);
+  text-align: center;
+}
+
+/* Heading */
+.container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #667eea;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #667eea;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #5a67d8;
+}
+
+/* Google button */
+.google-btn {
+  display: block;
+  margin-top: 15px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.google-btn:hover {
+  background: #f5f5f5;
+}
+
+/* Dashboard */
+.dashboard {
+  background: rgba(255, 255, 255, 0.744);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 400px;
+}
+
+.dashboard h2 {
+  margin-bottom: 15px;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  background: #e53e3e;
+}
+
+.logout-btn:hover {
+  background: #c53030;
+}
+
+.center-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page-container {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.dashboard {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 600px;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0e1552;
+  color: white;
+  padding: 12px 20px;
+}
+
+/* Logo */
+.logo {
+  font-weight: bold;
+}
+
+/* Center Links */
+.nav-links a {
+  margin: 0 10px;
+  text-decoration: none;   /* ❌ remove underline */
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+  background-color: #444;
+}
+
+/* Active Link */
+.nav-links .active {
+  font-weight: bold;
+}
+
+/* Right Side */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Username */
+.username {
+  font-weight: 500;
+}
+
+/* Logout (not button) */
+.logout {
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.logout:hover {
+  background-color: #444;
+}
+
+/* Login/Register links */
+.nav-item {
+  text-decoration: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.nav-item:hover {
+  background-color: #444;
+}

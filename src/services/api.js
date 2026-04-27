@@ -1,20 +1,19 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:2026/api"  // ✅ FIXED: correct port + /api prefix
+  baseURL: "http://localhost:2026"
 });
 
 API.interceptors.request.use((req) => {
   const token = localStorage.getItem("token");
-  
+
   if (token) {
     req.headers.Authorization = `Bearer ${token}`;
   }
-  
+
   return req;
 });
 
-// Add response interceptor for 401 handling
 API.interceptors.response.use(
   (response) => response,
   (error) => {

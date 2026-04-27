@@ -35,7 +35,11 @@ export default function Login() {
       console.log("AFTER SAVE TOKEN:", localStorage.getItem("token"));
       console.log("AFTER SAVE ROLE:", localStorage.getItem("role"));
 
-      window.location.href = "/dashboard";
+      if (res.data.role === "ADMIN") {
+  window.location.href = "/admin-dashboard";
+} else {
+  window.location.href = "/user-dashboard";
+}
     } catch (err) {
       console.log("LOGIN ERROR:", err);
       console.log("LOGIN ERROR RESPONSE:", err.response);
